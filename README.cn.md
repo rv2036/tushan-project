@@ -37,6 +37,7 @@
 
 ## 致谢
 
+- QSoC - Quick System on Chip Studio https://github.com/vowstar/qsoc
 - 香山 RISC-V 高性能 IP 项目： https://github.com/OpenXiangShan/XiangShan
 - iEDA and ECOS Team： https://github.com/openecos-projects
 - Vortex OpenGPU： https://github.com/vortexgpgpu/

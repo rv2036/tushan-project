@@ -37,6 +37,7 @@ The goal of this project is to build a processor (SoC) based on RISC-V that is s
 
 ## Acknowledgments
 
+- QSoC - Quick System on Chip Studio https://github.com/vowstar/qsoc
 -   XiangShan RISC-V High-Performance IP Project: https://github.com/OpenXiangShan/XiangShan
 -   iEDA and ECOS Team: https://github.com/openecos-projects
 -   Vortex OpenGPU: https://github.com/vortexgpgpu/
